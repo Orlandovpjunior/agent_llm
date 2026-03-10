@@ -1,0 +1,14 @@
+python-dotenv
+jupyter
+ipykernel
+langchain
+langchain-community
+langchain-classic
+langchain-chroma
+langchain-text-splitters
+langchain-huggingface
+langchain-ollama
+langchain-cohere
+chromadb
+pypdf
+sentence-transformers
