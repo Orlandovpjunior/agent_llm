@@ -1,0 +1,144 @@
+{
+  "summary": {
+    "total_questions": 12,
+    "supported_rate": 0.833,
+    "citation_rate": 0.833,
+    "refusal_rate": 0.167,
+    "avg_sources": 4.0,
+    "avg_latency_ms": 10196.2
+  },
+  "results": [
+    {
+      "id": "rag_01",
+      "question": "Quais sao os principais objetivos do eMAG no contexto de acessibilidade digital?",
+      "expected_topic": "objetivos do eMAG",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 10210.35,
+      "has_citation": true,
+      "is_refusal": false,
+      "source_count": 4
+    },
+    {
+      "id": "rag_02",
+      "question": "Quais responsabilidades tecnicas sao destacadas para equipes de desenvolvimento em acessibilidade?",
+      "expected_topic": "responsabilidades tecnicas",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 8568.93,
+      "has_citation": true,
+      "is_refusal": false,
+      "source_count": 4
+    },
+    {
+      "id": "rag_03",
+      "question": "Que recomendacoes aparecem para tornar conteudos educacionais mais inclusivos?",
+      "expected_topic": "conteudo educacional inclusivo",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 10894.93,
+      "has_citation": true,
+      "is_refusal": false,
+      "source_count": 4
+    },
+    {
+      "id": "rag_04",
+      "question": "Como os guias tratam navegacao por teclado e alternativas textuais?",
+      "expected_topic": "navegacao por teclado e texto alternativo",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 10607.8,
+      "has_citation": true,
+      "is_refusal": false,
+      "source_count": 4
+    },
+    {
+      "id": "rag_05",
+      "question": "Quais tipos de barreiras de acessibilidade sao citadas em ambientes digitais?",
+      "expected_topic": "barreiras de acessibilidade",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 6404.11,
+      "has_citation": true,
+      "is_refusal": false,
+      "source_count": 4
+    },
+    {
+      "id": "rag_06",
+      "question": "Quais orientacoes sao dadas para avaliacao e monitoramento continuo da acessibilidade?",
+      "expected_topic": "monitoramento e avaliacao",
+      "status": "recusa_por_falta_de_evidencia",
+      "self_check": "NAO_SUPORTADA",
+      "elapsed_ms": 11352.97,
+      "has_citation": false,
+      "is_refusal": true,
+      "source_count": 4
+    },
+    {
+      "id": "rag_07",
+      "question": "Como os documentos abordam o papel institucional na governanca de acessibilidade?",
+      "expected_topic": "governanca institucional",
+      "status": "recusa_por_falta_de_evidencia",
+      "self_check": "NAO_SUPORTADA",
+      "elapsed_ms": 10888.75,
+      "has_citation": false,
+      "is_refusal": true,
+      "source_count": 4
+    },
+    {
+      "id": "rag_08",
+      "question": "Que praticas sao recomendadas para formularios e interacoes acessiveis?",
+      "expected_topic": "formularios acessiveis",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 9401.42,
+      "has_citation": true,
+      "is_refusal": false,
+      "source_count": 4
+    },
+    {
+      "id": "rag_09",
+      "question": "Quais orientacoes existem para producao de materiais didaticos digitais acessiveis?",
+      "expected_topic": "materiais didaticos acessiveis",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 13359.62,
+      "has_citation": true,
+      "is_refusal": false,
+      "source_count": 4
+    },
+    {
+      "id": "rag_10",
+      "question": "Que relacao os documentos fazem entre inclusao digital e equidade educacional?",
+      "expected_topic": "inclusao digital e equidade",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 9673.86,
+      "has_citation": true,
+      "is_refusal": false,
+      "source_count": 4
+    },
+    {
+      "id": "rag_11",
+      "question": "Quais recomendacoes aparecem para uso de tecnologias assistivas no ensino?",
+      "expected_topic": "tecnologias assistivas",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 11711.76,
+      "has_citation": true,
+      "is_refusal": false,
+      "source_count": 4
+    },
+    {
+      "id": "rag_12",
+      "question": "Como os documentos sugerem priorizar um plano de adequacao de acessibilidade?",
+      "expected_topic": "priorizacao do plano de adequacao",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 9279.92,
+      "has_citation": true,
+      "is_refusal": false,
+      "source_count": 4
+    }
+  ]
+}

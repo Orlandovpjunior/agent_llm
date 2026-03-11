@@ -1,0 +1,47 @@
+{
+  "success_rate": 0.2,
+  "avg_time_ms": 23644.51,
+  "avg_steps": 5,
+  "results": [
+    {
+      "id": "auto_01",
+      "input": "Gerar checklist de acessibilidade para pagina de login de AVA.",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 21037.72,
+      "success": false
+    },
+    {
+      "id": "auto_02",
+      "input": "Montar plano de adequacao para PDFs de edital sem texto alternativo.",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 22649.01,
+      "success": false
+    },
+    {
+      "id": "auto_03",
+      "input": "Criar relatorio de nao conformidades mais comuns em formulario online.",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 28953.94,
+      "success": true
+    },
+    {
+      "id": "auto_04",
+      "input": "Propor roteiro de validacao para contraste e navegacao por teclado.",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 25043.04,
+      "success": false
+    },
+    {
+      "id": "auto_05",
+      "input": "Sugerir plano semanal de melhoria para acessibilidade no ambiente virtual.",
+      "status": "ok",
+      "self_check": "SUPORTADA",
+      "elapsed_ms": 20538.83,
+      "success": false
+    }
+  ]
+}

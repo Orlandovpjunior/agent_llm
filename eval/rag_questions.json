@@ -1,0 +1,63 @@
+[
+  {
+    "id": "rag_01",
+    "question": "Quais sao os principais objetivos do eMAG no contexto de acessibilidade digital?",
+    "expected_topic": "objetivos do eMAG"
+  },
+  {
+    "id": "rag_02",
+    "question": "Quais responsabilidades tecnicas sao destacadas para equipes de desenvolvimento em acessibilidade?",
+    "expected_topic": "responsabilidades tecnicas"
+  },
+  {
+    "id": "rag_03",
+    "question": "Que recomendacoes aparecem para tornar conteudos educacionais mais inclusivos?",
+    "expected_topic": "conteudo educacional inclusivo"
+  },
+  {
+    "id": "rag_04",
+    "question": "Como os guias tratam navegacao por teclado e alternativas textuais?",
+    "expected_topic": "navegacao por teclado e texto alternativo"
+  },
+  {
+    "id": "rag_05",
+    "question": "Quais tipos de barreiras de acessibilidade sao citadas em ambientes digitais?",
+    "expected_topic": "barreiras de acessibilidade"
+  },
+  {
+    "id": "rag_06",
+    "question": "Quais orientacoes sao dadas para avaliacao e monitoramento continuo da acessibilidade?",
+    "expected_topic": "monitoramento e avaliacao"
+  },
+  {
+    "id": "rag_07",
+    "question": "Como os documentos abordam o papel institucional na governanca de acessibilidade?",
+    "expected_topic": "governanca institucional"
+  },
+  {
+    "id": "rag_08",
+    "question": "Que praticas sao recomendadas para formularios e interacoes acessiveis?",
+    "expected_topic": "formularios acessiveis"
+  },
+  {
+    "id": "rag_09",
+    "question": "Quais orientacoes existem para producao de materiais didaticos digitais acessiveis?",
+    "expected_topic": "materiais didaticos acessiveis"
+  },
+  {
+    "id": "rag_10",
+    "question": "Que relacao os documentos fazem entre inclusao digital e equidade educacional?",
+    "expected_topic": "inclusao digital e equidade"
+  },
+  {
+    "id": "rag_11",
+    "question": "Quais recomendacoes aparecem para uso de tecnologias assistivas no ensino?",
+    "expected_topic": "tecnologias assistivas"
+  },
+  {
+    "id": "rag_12",
+    "question": "Como os documentos sugerem priorizar um plano de adequacao de acessibilidade?",
+    "expected_topic": "priorizacao do plano de adequacao"
+  }
+]
+

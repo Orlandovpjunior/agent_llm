@@ -1,0 +1,73 @@
+[
+  {
+    "name": "eMAG v3.1 (Governo Digital)",
+    "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/eMAGv31.pdf/@@download/file",
+    "filename": "emag-v31.pdf",
+    "priority": "alta",
+    "enabled": true
+  },
+  {
+    "name": "Checklist eMAG para Desenvolvedores",
+    "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/emag-checklist-acessibilidade-desenvolvedores.pdf/@@download/file",
+    "filename": "emag-checklist-desenvolvedores.pdf",
+    "priority": "alta",
+    "enabled": true
+  },
+  {
+    "name": "Checklist eMAG para Deficientes Visuais",
+    "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/emag-checklist-acessibilidade-dv.pdf/@@download/file",
+    "filename": "emag-checklist-dv.pdf",
+    "priority": "alta",
+    "enabled": true
+  },
+  {
+    "name": "Guia de Boas Praticas para Acessibilidade Digital (gov.br)",
+    "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/guiaboaspraaticasparaacessibilidadedigital.pdf",
+    "filename": "guia-boas-praticas-acessibilidade-digital.pdf",
+    "priority": "alta",
+    "enabled": true
+  },
+  {
+    "name": "ABNT NBR 17225 - Acessibilidade Digital",
+    "url": "https://mwpt.com.br/wp-content/uploads/2025/04/ABNT-NBR-17225-Acessibilidade-Digital.pdf",
+    "filename": "abnt-nbr-17225-acessibilidade-digital.pdf",
+    "priority": "media",
+    "enabled": true
+  },
+  {
+    "name": "UNESCO IITE - Digital Technologies for Inclusive Education",
+    "url": "https://iite.unesco.org/wp-content/uploads/2025/01/IITE_Publication-2_Recommendations.pdf",
+    "filename": "unesco-iite-digital-technologies-inclusive-education.pdf",
+    "priority": "media",
+    "enabled": true
+  },
+  {
+    "name": "EduCAPES - Educacao Inclusiva (Livro)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/431185/2/Edu_Inc_Livro_WEB.pdf",
+    "filename": "educapes-educacao-inclusiva-livro.pdf",
+    "priority": "media",
+    "enabled": true
+  },
+  {
+    "name": "EduCAPES - Praticas Educacionais Inclusivas",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/739820/2/Pr%C3%A1ticas%20Educacionais%20Inclusivas.pdf",
+    "filename": "educapes-praticas-educacionais-inclusivas.pdf",
+    "priority": "media",
+    "enabled": true
+  },
+  {
+    "name": "EduCAPES - Vozes que Incluem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/1132348/1/Vozes%20que%20incluem%20desafios%20e%20saberes%20da%20educa%C3%A7%C3%A3o%20inclusiva.pdf",
+    "filename": "educapes-vozes-que-incluem.pdf",
+    "priority": "media",
+    "enabled": true
+  },
+  {
+    "name": "UN - Disability Rights Inclusive Education Training Manual",
+    "url": "https://www.un.org/disabilities/documents/unvf/DisabilityRights_InclusiveEduTrainingManual_10Dec2015.pdf",
+    "filename": "un-disability-rights-inclusive-education-training-manual.pdf",
+    "priority": "media",
+    "enabled": true
+  }
+]
+

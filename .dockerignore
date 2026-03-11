@@ -1,0 +1,13 @@
+.git
+.gitignore
+.venv
+__pycache__
+.pytest_cache
+.ipynb_checkpoints
+logs
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.tmp
+

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "auto_01",
+    "input": "Gerar checklist de acessibilidade para pagina de login de AVA.",
+    "expected": "Checklist priorizado com citacoes."
+  },
+  {
+    "id": "auto_02",
+    "input": "Montar plano de adequacao para PDFs de edital sem texto alternativo.",
+    "expected": "Acoes por responsavel e prioridade."
+  },
+  {
+    "id": "auto_03",
+    "input": "Criar relatorio de nao conformidades mais comuns em formulario online.",
+    "expected": "Relatorio com recomendacoes e referencias."
+  },
+  {
+    "id": "auto_04",
+    "input": "Propor roteiro de validacao para contraste e navegacao por teclado.",
+    "expected": "Roteiro de auditoria com etapas."
+  },
+  {
+    "id": "auto_05",
+    "input": "Sugerir plano semanal de melhoria para acessibilidade no ambiente virtual.",
+    "expected": "Plano em fases com prioridades."
+  }
+]
+
